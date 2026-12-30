@@ -327,8 +327,7 @@ h1 {
 .package-card,
 .step-card,
 .faq-item,
-.about-card,
-.lab-card {
+.about-card {
   background: linear-gradient(180deg, rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.025));
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -453,8 +452,7 @@ section[id] {
 
 .service-grid,
 .package-grid,
-.step-grid,
-.lab-grid {
+.step-grid {
   display: grid;
   gap: 18px;
 }
@@ -466,7 +464,6 @@ section[id] {
 .glass-card,
 .package-card,
 .step-card,
-.lab-card,
 .about-card {
   padding: 24px;
   transform-style: preserve-3d;
@@ -474,8 +471,7 @@ section[id] {
 }
 
 .glass-card:hover,
-.package-card:hover,
-.lab-card:hover {
+.package-card:hover {
   border-color: rgba(110, 200, 255, 0.35);
 }
 
@@ -493,16 +489,14 @@ section[id] {
 
 .glass-card h3,
 .package-card h3,
-.step-card h3,
-.lab-card h3 {
+.step-card h3 {
   font-size: 1.2rem;
   margin-bottom: 10px;
 }
 
 .glass-card p,
 .package-card p,
-.step-card p,
-.lab-card p {
+.step-card p {
   margin: 0;
   color: var(--muted);
 }
@@ -607,8 +601,7 @@ section[id] {
   color: var(--cyan);
 }
 
-.cred-list,
-.lab-list {
+.cred-list {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -616,8 +609,7 @@ section[id] {
   gap: 12px;
 }
 
-.cred-list li,
-.lab-list li {
+.cred-list li {
   padding: 12px 14px;
   border: 1px solid var(--line);
   border-radius: 14px;
@@ -625,36 +617,10 @@ section[id] {
   color: var(--muted);
 }
 
-.cred-list strong,
-.lab-list strong {
+.cred-list strong {
   display: block;
   color: var(--text);
   margin-bottom: 4px;
-}
-
-.lab-grid {
-  grid-template-columns: repeat(3, 1fr);
-  margin-top: 22px;
-}
-
-.lab-card .tag {
-  display: inline-flex;
-  margin-bottom: 12px;
-  padding: 4px 8px;
-  border-radius: 999px;
-  border: 1px solid var(--line);
-  color: var(--cyan);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.lab-card a {
-  display: inline-flex;
-  margin-top: 14px;
-  color: var(--cyan);
-  font-weight: 600;
 }
 
 .faq-list {
@@ -757,7 +723,6 @@ section[id] {
   .about-grid,
   .service-grid,
   .package-grid,
-  .lab-grid,
   .step-grid {
     grid-template-columns: 1fr 1fr;
   }
@@ -819,7 +784,6 @@ section[id] {
 
   .service-grid,
   .package-grid,
-  .lab-grid,
   .step-grid {
     grid-template-columns: 1fr;
   }
