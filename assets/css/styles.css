@@ -280,7 +280,7 @@ h3 {
 
 h1 {
   font-size: clamp(2.4rem, 5vw, 4.35rem);
-  max-width: 12ch;
+  max-width: 16ch;
 }
 
 .gradient-text {

@@ -1,6 +1,6 @@
 # SelbyAI
 
-Static landing page for **SelbyAI**, an AI and cloud consultancy.
+Static landing page for **SelbyAI**, an AI consulting and implementation practice for businesses.
 
 The site is a single `index.html` plus assets. There is no build step, backend, form handler, payment flow, or tracker. Booking buttons open a prefilled email to `astartesprime.llc@gmail.com`.
 
