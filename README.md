@@ -2,7 +2,7 @@
 
 Static landing page for **SelbyAI**, an AI consulting and implementation practice for businesses.
 
-The site is a single `index.html` plus assets. There is no build step, backend, form handler, payment flow, or tracker. Booking buttons open a prefilled email to `astartesprime.llc@gmail.com`.
+The site is a single `index.html` plus assets. There is no build step, custom backend, payment flow, or tracker. The contact form posts to FormSubmit, which emails `astartesprime.llc@gmail.com`. The first FormSubmit submission sends a one-time activation email to that inbox; it must be confirmed before later messages are delivered.
 
 When GitHub Pages is enabled, the site will live at [https://rselby2024.github.io/ai-consulting/](https://rselby2024.github.io/ai-consulting/).
 
@@ -32,6 +32,6 @@ Do this only after you have previewed the site and merged to `main`.
 
 - `index.html` — the landing page
 - `assets/css/styles.css` — layout, theme, and motion
-- `assets/js/main.js` — hero canvas, scroll reveal, card tilt, mobile nav
+- `assets/js/main.js` — hero canvas, scroll reveal, card tilt, mobile nav, contact form
 - `assets/img/favicon.svg` — favicon and brand mark
 - `assets/img/og-image.png` — Open Graph / social preview image
