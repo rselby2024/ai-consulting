@@ -70,6 +70,13 @@
     });
   }
 
+  if (reduceMotion) {
+    document.querySelectorAll(".agent-diagram .pulses").forEach((group) => group.remove());
+    document.querySelectorAll(".agent-diagram .flow").forEach((path) => {
+      path.style.animation = "none";
+    });
+  }
+
   const contactForm = document.getElementById("contact-form");
   const packageSelect = document.getElementById("package");
   const replyTo = document.getElementById("replyto");
@@ -83,7 +90,7 @@
     if (match) packageSelect.value = value;
   };
 
-  document.querySelectorAll('a[href="#contact"]').forEach((link) => {
+  document.querySelectorAll('a[href="#contact"], a[href="#contact-form"]').forEach((link) => {
     link.addEventListener("click", () => {
       setPackage(link.getAttribute("data-package") || "General inquiry");
     });

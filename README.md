@@ -1,6 +1,6 @@
 # SelbyAI
 
-Static landing page for **SelbyAI**, an AI consulting and implementation practice for businesses.
+Static landing page for **SelbyAI**, an AI integration and business automation consultancy for small businesses.
 
 The site is a single `index.html` plus assets. There is no build step, custom backend, payment flow, or tracker. The contact form posts to FormSubmit, which emails `astartesprime.llc@gmail.com`. The first FormSubmit submission sends a one-time activation email to that inbox; it must be confirmed before later messages are delivered.
 
